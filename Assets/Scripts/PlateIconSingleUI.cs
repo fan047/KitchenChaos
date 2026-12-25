@@ -11,7 +11,7 @@ public class PlateIconSingleUI : MonoBehaviour
     public void SetKitchenObjectSO(KitchenObjectSO kitchenObjectSO)
     {
         image.sprite = kitchenObjectSO.sprite;
-        
+        image.enabled = true;
     }
 
 }

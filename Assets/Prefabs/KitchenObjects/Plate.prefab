@@ -144,6 +144,7 @@ GameObject:
   - component: {fileID: 5283959088863364166}
   - component: {fileID: 7621581836855384990}
   - component: {fileID: 8997589775759780537}
+  - component: {fileID: 5455323518086436360}
   m_Layer: 0
   m_Name: PlateIconsUI
   m_TagString: Untagged
@@ -272,6 +273,19 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   plateKitchenObject: {fileID: -7092481992722165324}
   iconTemplate: {fileID: 4656902029619284798}
+--- !u!114 &5455323518086436360
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4156474592572611261}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 13fba0f829f80254a9ff359f449da97b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  mode: 2
 --- !u!1 &6435844268320766714
 GameObject:
   m_ObjectHideFlags: 0
