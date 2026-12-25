@@ -14,11 +14,11 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   currentVersion: 1.01
   subtype: kitchenchaos
-  lastShownTimestamp: 1797948280
+  lastShownTimestamp: 1798174659
   lastUpdateResponse:
     version: 1.01
     versionUrl: https://unitycodemonkey.com
-  checkedLastUpdateTimestamp: 1797948280
+  checkedLastUpdateTimestamp: 1798174659
   lastQOTDResponse:
     questionId: 365
     questionText: 'What is the possible error in this code:
@@ -42,26 +42,26 @@ MonoBehaviour:
     answerC: 2 ticks at once
     answerD: 
     answerE: 
-  lastQotdTimestamp: 1797948280
+  lastQotdTimestamp: 1798174659
   lastDynamicHeaderResponse:
     topImageUrl: https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/74e4e725-fcaa-469e-a88e-33487d2efce3/image.png
     topText: My decades of indie dev experience applied to the AI age! Coming soon!
     topLink: aigamedev
     bottomText: FREE Game Dev Insights every week straight to your inbox!
     bottomLink: gamedevreport
-  lastDynamicHeaderTimestamp: 1797948280
+  lastDynamicHeaderTimestamp: 1798174659
   websiteLatestMessage:
     text: <a href="https://cmonkey.co/freecourses">Check out all my FREE courses!
       Click here!</a>
-  websiteLatestMessageTimestamp: 1797948280
+  websiteLatestMessageTimestamp: 1798174659
   websiteLatestVideos:
     videos:
+    - youTubeId: 8hgptynuL7Q
+      title: OpenAI SOLVED AI Game Development? (GPT-Ada)
     - youTubeId: 42nANeYph2I
       title: Will AI KILL Game Engines? (Unity, Unreal, Godot?)
     - youTubeId: 6cT04NZPezc
       title: Why AI Game Dev is less of a revolution than it seems
     - youTubeId: -oNkGEUtLsU
       title: This Game Dev AI does what NO OTHER can do!
-    - youTubeId: IdQ5M1649Wk
-      title: 5,000 copies was a failure, 500 was a success. Why?
-  websiteLatestVideosTimestamp: 1797948280
+  websiteLatestVideosTimestamp: 1798174659
