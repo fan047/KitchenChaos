@@ -108,6 +108,11 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 5000203022006570170, guid: 058711a02baf1984db3d9baf9a6678c4,
+        type: 3}
+      propertyPath: mode
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 5101491503948617119, guid: 058711a02baf1984db3d9baf9a6678c4,
         type: 3}
       propertyPath: hasProgressGameObject
