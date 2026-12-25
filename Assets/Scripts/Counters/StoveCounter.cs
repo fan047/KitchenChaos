@@ -3,8 +3,10 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
-public class StoveCounter : BaseCounter
+public class StoveCounter : BaseCounter, IHasProgress
 {
+    public event EventHandler<IHasProgress.OnProgressChangedEventArgs> OnProgressChanged;
+
     public event EventHandler<OnStateChangedEventArgs> OnStateChanged;
     public class OnStateChangedEventArgs : EventArgs
     {
@@ -41,6 +43,10 @@ public class StoveCounter : BaseCounter
                     break;
                 case State.Frying:
                     fryingTimer += Time.deltaTime;
+
+                    OnProgressChanged?.Invoke(this, new IHasProgress.OnProgressChangedEventArgs
+                    {progressNormalized = fryingTimer / fryingRecipeSO.fryingTimerMax});
+
                     if(fryingTimer > fryingRecipeSO.fryingTimerMax)
                     {
                         //炸好了
@@ -54,13 +60,20 @@ public class StoveCounter : BaseCounter
 
                         OnStateChanged?.Invoke(this, new OnStateChangedEventArgs
                         {state = state});
+
+                        OnProgressChanged?.Invoke(this, new IHasProgress.OnProgressChangedEventArgs
+                        {progressNormalized = fryingTimer / fryingRecipeSO.fryingTimerMax});
                     }
                     break;
                 case State.Fried:
                     burningTimer += Time.deltaTime;
+
+                    OnProgressChanged?.Invoke(this, new IHasProgress.OnProgressChangedEventArgs
+                    {progressNormalized = burningTimer / burningRecipeSO.burningTimerMax});
+
                     if(burningTimer > burningRecipeSO.burningTimerMax)
                     {
-                        //炸好了
+                        //炸糊了
                         GetKitchenObject().DestroySelf();
 
                         KitchenObject.SpawnKitchenObject(burningRecipeSO.output, this);
@@ -68,6 +81,9 @@ public class StoveCounter : BaseCounter
 
                         OnStateChanged?.Invoke(this, new OnStateChangedEventArgs
                         {state = state});
+
+                        OnProgressChanged?.Invoke(this, new IHasProgress.OnProgressChangedEventArgs
+                        {progressNormalized = 0f});
                     }
                     break;
                 case State.Burned:
