@@ -14,11 +14,11 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   currentVersion: 1.01
   subtype: kitchenchaos
-  lastShownTimestamp: 1798174659
+  lastShownTimestamp: 1798277613
   lastUpdateResponse:
     version: 1.01
     versionUrl: https://unitycodemonkey.com
-  checkedLastUpdateTimestamp: 1798174659
+  checkedLastUpdateTimestamp: 1798277613
   lastQOTDResponse:
     questionId: 365
     questionText: 'What is the possible error in this code:
@@ -42,18 +42,18 @@ MonoBehaviour:
     answerC: 2 ticks at once
     answerD: 
     answerE: 
-  lastQotdTimestamp: 1798174659
+  lastQotdTimestamp: 1798277613
   lastDynamicHeaderResponse:
     topImageUrl: https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,format=auto,onerror=redirect/uploads/asset/file/74e4e725-fcaa-469e-a88e-33487d2efce3/image.png
     topText: My decades of indie dev experience applied to the AI age! Coming soon!
     topLink: aigamedev
     bottomText: FREE Game Dev Insights every week straight to your inbox!
     bottomLink: gamedevreport
-  lastDynamicHeaderTimestamp: 1798174659
+  lastDynamicHeaderTimestamp: 1798277613
   websiteLatestMessage:
     text: <a href="https://cmonkey.co/freecourses">Check out all my FREE courses!
       Click here!</a>
-  websiteLatestMessageTimestamp: 1798174659
+  websiteLatestMessageTimestamp: 1798277613
   websiteLatestVideos:
     videos:
     - youTubeId: 8hgptynuL7Q
@@ -64,4 +64,4 @@ MonoBehaviour:
       title: Why AI Game Dev is less of a revolution than it seems
     - youTubeId: -oNkGEUtLsU
       title: This Game Dev AI does what NO OTHER can do!
-  websiteLatestVideosTimestamp: 1798174659
+  websiteLatestVideosTimestamp: 1798277613
