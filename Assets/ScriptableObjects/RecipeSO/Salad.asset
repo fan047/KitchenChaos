@@ -13,9 +13,6 @@ MonoBehaviour:
   m_Name: Salad
   m_EditorClassIdentifier: 
   kitchenObjectSOList:
-  - {fileID: 11400000, guid: 1b6024ba2f5bb5642b287c418ad42f58, type: 2}
-  - {fileID: 11400000, guid: a6585f765425ac744886d3ee84eaad06, type: 2}
-  - {fileID: 11400000, guid: d45fc42bb448c2146a7e052c80306329, type: 2}
   - {fileID: 11400000, guid: 710727cc7fee9814d9628fbef9ac8636, type: 2}
   - {fileID: 11400000, guid: 3a46bbc0a6810aa4c9fa1d56b8f4ac36, type: 2}
-  recipeName: MEGAburger
+  recipeName: Salad
