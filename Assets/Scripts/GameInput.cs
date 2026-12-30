@@ -27,6 +27,15 @@ public class GameInput : MonoBehaviour
 
     }
 
+    private void OnDestroy()
+    {
+        playerInputActions.Player.Interact.performed -= Interact_performed;
+        playerInputActions.Player.InteractAlternate.performed -= InteractAlternate_performed;
+        playerInputActions.Player.Pause.performed -= Pause_performed;
+
+        playerInputActions.Dispose();
+    }
+
     private void Interact_performed(InputAction.CallbackContext obj)
     {
         // 订阅了.perfrormed事件的Interact_performed方法被调用，触发OnInteractAction事件
