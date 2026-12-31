@@ -91,7 +91,7 @@ public class Player : MonoBehaviour, IKitchenObjectParent
 
             // 尝试仅在X方向移动
             Vector3 moveDirX = new Vector3(moveDir.x, 0, 0).normalized;
-            canMove = moveDir.x != 0 && 
+            canMove = (moveDir.x < -0.5 || moveDir.x > 0.5) && 
             !Physics.CapsuleCast(transform.position, transform.position + Vector3.up * playerHeight, playerRadius, moveDirX, moveDistance);
 
             if(canMove)
@@ -105,7 +105,7 @@ public class Player : MonoBehaviour, IKitchenObjectParent
 
                 // 尝试仅在Z方向移动
                 Vector3 moveDirZ = new Vector3(0, 0, moveDir.z).normalized;
-                canMove = moveDir.z != 0 && 
+                canMove = (moveDir.z < -0.5 || moveDir.z > 0.5) && 
                 !Physics.CapsuleCast(transform.position, transform.position + Vector3.up * playerHeight, playerRadius, moveDirZ, moveDistance);
 
                 if(canMove)
