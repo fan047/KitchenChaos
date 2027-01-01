@@ -80,6 +80,14 @@ public class SoundManager : MonoBehaviour
         PlaySound(audioClipRefsSO.footstep, position, volume);
     }
 
+    public void PlayWarningSound(Vector3 position)
+    {
+        AudioClip[] clips = audioClipRefsSO.warning;
+        if (clips.Length == 0) return;
+
+        PlaySound(clips[Random.Range(0, clips.Length)], position, 0.8f);
+    }
+
     public void ChangeVolume()
     {
         volume += 0.1f;

@@ -62,7 +62,7 @@ public class StoveCounter : BaseCounter, IHasProgress
                         {state = state});
 
                         OnProgressChanged?.Invoke(this, new IHasProgress.OnProgressChangedEventArgs
-                        {progressNormalized = fryingTimer / fryingRecipeSO.fryingTimerMax});
+                        {progressNormalized = 0f});
                     }
                     break;
                 case State.Fried:

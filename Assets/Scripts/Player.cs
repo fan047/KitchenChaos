@@ -44,7 +44,7 @@ public class Player : MonoBehaviour, IKitchenObjectParent
 
     private void GameInput_OnInteractAction(object sender, EventArgs e)
     {
-        if(!KitchenGameManager.Instance.IsGamePlaying()) return;
+        if(!KitchenGameManager.Instance.IsGamePlaying() || KitchenGameManager.Instance.IsGamePaused()) return;
         
         if(selectedCounter != null)
         {
@@ -54,7 +54,7 @@ public class Player : MonoBehaviour, IKitchenObjectParent
 
     private void GameInput_OnInteractAlternateAction(object sender, EventArgs e)
     {
-        if(!KitchenGameManager.Instance.IsGamePlaying()) return;
+        if(!KitchenGameManager.Instance.IsGamePlaying() || KitchenGameManager.Instance.IsGamePaused()) return;
         
         if(selectedCounter != null)
         {
@@ -64,6 +64,12 @@ public class Player : MonoBehaviour, IKitchenObjectParent
 
     private void Update()
     {
+        if (KitchenGameManager.Instance.IsWaitingToStart() || KitchenGameManager.Instance.IsGamePaused())
+        {
+            isWalking = false;
+            return;
+        }
+
         HandleMovement();
         HandleInteractions();
     }
@@ -124,7 +130,7 @@ public class Player : MonoBehaviour, IKitchenObjectParent
             transform.position += moveDir * moveDistance;
         }
 
-        isWalking = moveDir != Vector3.zero;
+        isWalking = canMove && moveDir != Vector3.zero && moveDistance > 0f;
 
         transform.forward = Vector3.Slerp(transform.forward, moveDir, Time.deltaTime * rotationSpeed);
     }

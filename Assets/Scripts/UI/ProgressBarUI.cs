@@ -10,6 +10,12 @@ public class ProgressBarUI : MonoBehaviour
     [SerializeField] private Image barImage;
 
     private IHasProgress hasProgress;
+    private Color defaultBarColor;
+
+    private void Awake()
+    {
+        defaultBarColor = barImage.color;
+    }
 
     private void Start()
     {
@@ -29,8 +35,8 @@ public class ProgressBarUI : MonoBehaviour
 
     private void HasProgress_OnProgressChanged(object sender, IHasProgress.OnProgressChangedEventArgs e)
     {
-        barImage.fillAmount = e.progressNormalized;
-        if(e.progressNormalized == 0f || e.progressNormalized == 1f)
+        barImage.fillAmount = Mathf.Clamp01(e.progressNormalized);
+        if(e.progressNormalized <= 0f || e.progressNormalized >= 1f)
         {
             Hide();
         }
@@ -38,6 +44,16 @@ public class ProgressBarUI : MonoBehaviour
         {
             Show();
         }
+    }
+
+    public void SetBarColor(Color color)
+    {
+        barImage.color = color;
+    }
+
+    public void ResetBarColor()
+    {
+        barImage.color = defaultBarColor;
     }
 
     private void Show()

@@ -29,6 +29,8 @@ public class DeliveryManager : MonoBehaviour
 
     private void Update()
     {
+        if (KitchenGameManager.Instance.IsWaitingToStart() || KitchenGameManager.Instance.IsGamePaused()) return;
+
         spawnRecipeTimer -= Time.deltaTime;
         if (spawnRecipeTimer <= 0f)
         {

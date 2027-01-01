@@ -16,6 +16,8 @@ public class PlatesCounter : BaseCounter
 
     private void Update()
     {
+        if (KitchenGameManager.Instance.IsWaitingToStart() || KitchenGameManager.Instance.IsGamePaused()) return;
+
         spawnPlateTimer += Time.deltaTime;
         if(spawnPlateTimer > spawnPlateTimerMax)
         {
